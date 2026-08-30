@@ -1,0 +1,63 @@
+# Copyright & Intellectual Property Notice
+
+**Project:** MedFlowX  
+**Project Author and Maintainer:** Saqib Ahmad Bhat  
+**Year:** 2026  
+
+---
+
+Copyright © 2026 Saqib Ahmad Bhat. All rights reserved with respect to original work contributed to this project.
+
+MedFlowX is an independently maintained and substantially modified software project by Saqib Ahmad Bhat.
+
+The repository contains original software, documentation, architectural changes, security improvements, interface modifications, features, configuration, and other contributions authored by Saqib Ahmad Bhat.
+
+Where this project incorporates or derives from third-party open-source software or source material, the original copyright notices, licenses, and attribution requirements remain applicable to those portions.
+
+No ownership of third-party software or intellectual property is claimed by this copyright notice.
+
+---
+
+### Original Contributions
+
+This project has been substantially modified, extended, documented, secured, and maintained by Saqib Ahmad Bhat. Original contributions include:
+
+- **Software Architecture & System Design:** End-to-end architectural overhaul, centralized API services, context providers, and role-based access control (RBAC).
+- **New Application Features:** Real-time clinical queue management, interactive appointment calendars, care team directories, electronic prescription (e-Rx) authoring and print suite, and dynamic time slot reservation.
+- **Backend & REST API Enhancements:** Normalized UTC boundary queries to eliminate timezone offset bugs, compound MongoDB indexing to prevent double-booking collisions, and expanded data models.
+- **Frontend & Modern UI/UX:** Complete design system overhaul with glassmorphism aesthetics, responsive layouts, accessible modal dialogs, KPI stat cards, skeleton loaders, and interactive toast notification managers.
+- **Security & Configuration:** Environment-driven secret isolation (`.env`), centralized JWT token authorization middleware, and global JSON error interceptors.
+- **Analytics & Facility Oversight:** Executive hospital dashboard with real-time bed occupancy rates, department specialty distribution metrics, and system-wide consultation audit logs.
+- **Deployment & DevOps:** Multi-stage Docker containerization for frontend and backend, Nginx SPA routing configuration, and root `docker-compose` orchestration.
+- **Documentation & Testing:** Comprehensive technical documentation, API specifications, testing and verification suites.
+
+---
+
+### Third-Party Software
+
+This repository may contain or depend upon software, libraries, frameworks, assets, code, or other materials created by third parties.
+
+Third-party components remain the property of their respective authors and copyright holders and are governed by their applicable licenses.
+
+Nothing in this notice transfers ownership of third-party software or overrides the terms of any applicable third-party license.
+
+---
+
+### Attribution
+
+The project from which the initial application structure was derived is:
+
+**MKPTechnicals — Hospital Management System MERN**  
+Original repository: [https://github.com/MKPTechnicals/Hospital-Management-System-MERN](https://github.com/MKPTechnicals/Hospital-Management-System-MERN)
+
+The original authors and copyright holders retain their rights in their original contributions.
+
+---
+
+### Project Author & Maintainer
+
+**Saqib Ahmad Bhat**
+- **GitHub:** [https://github.com/SaqibAhmadBhat](https://github.com/SaqibAhmadBhat)
+- **LinkedIn:** [https://linkedin.com/in/saqibahmadbhat](https://linkedin.com/in/saqibahmadbhat)
+- **ORCID:** [https://orcid.org/0009-0003-9248-6174](https://orcid.org/0009-0003-9248-6174)
+- **Portfolio:** [https://saqibahmadbhat.github.io/Portfolio/](https://saqibahmadbhat.github.io/Portfolio/)
